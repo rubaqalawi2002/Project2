@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Hello, world!</title>
+</head>
+<style>
+    p {
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    .card-r:hover{
+        transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+
+    }
+    .card-r {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px; /* زوايا ناعمة */
+}
+
+</style>
+
+<body>
+
+    <div class="container  "
+        style="background-color: #000000; height: 75px; width: 30opx; padding: 0px;">
+        <nav class="navbar navbar-expand-lg navbar-dark ">
+            <div class="container py-2"> <!-- خليت container هنا عشان يكون نفس عرض السكشن -->
+                <!-- Logo -->
+                <a style="font-weight: 700;" class="navbar-brand" href="#">SPiN</a>
+
+                <!-- Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Links -->
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <!-- اليسار -->
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" id="navbarDropdown1" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Create
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" id="navbarDropdown2" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Deploy
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" id="navbarDropdown3" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Manage
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown3">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <!-- اليمين -->
+                    <ul class="navbar-nav ms-auto rounded px-2 bg-secondary">
+                        <li class="nav-item d-flex align-items-center me-2">
+                            <span class="text-white fw-bold">Deploy</span>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdownRight"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Set Up
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownRight">
+                                <li><a class="dropdown-item" href="#">My Account</a></li>
+                                <li><a class="dropdown-item" href="#">Settings</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Logout</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item d-flex align-items-center me-2">
+                            <span class="text-white fw-bold">Contact</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+
+
+    <div class="container py-5">
+
+
+
+
+
+        <div class="row  py-5 mt-5 ">
+            <div class="col-md-6">
+
+                <h1 style="font-size:400%;font-family: fantasy; color: rgb(207, 147, 36);">
+                    Design & Codel<br> Better Together.
+                </h1>
+                <h6 style="font-family: Arial, Helvetica, sans-serif; font-size: 100%;">It’s Not your Lifespan,
+                    it’s your Wingspan. From Homeless
+                    <br>.How to Land an Airplane
+                    Without Landing Gear.
+                </h6>
+                <button type="button" class="btn btn-dark mt-5">Get started click here</button>
+            </div>
+            <div class="col-md-6">
+                <img style="height: 100%; width: 100%;" src="/img/15.webp" alt="">
+
+            </div>
+        </div>
+        <div class="row ">
+            <div class="col">
+                <h6  style="font-family: fantasy; font-size:x-large;">SAMSUNG</h6>
+            </div>
+            <div class="col">
+                <h6 style="font-family: fantasy;  font-size:x-large;">Canon</h6>
+            </div>
+            <div class="col">
+                <h6 style="font-family: fantasy;  font-size:x-large;">Nikon</h6>
+            </div>
+            <div class="col">
+                <h6 style="font-family: fantasy;  font-size:x-large;">Sony</h6>
+            </div>
+            <div class="col">
+                <h6 style="font-family: fantasy;  font-size:x-large;">Uber</h6>
+            </div>
+            <div class="col">
+                <h6 style="font-family: fantasy;   font-size:x-large;">Thder</h6>
+            </div>
+            <div class="col">
+                <h6 style="font-family: fantasy;  font-size:x-large;">Unky</h6>
+            </div>
+            <div class="col">
+                <h6 style="font-family: fantasy;  font-size:x-large;">Netflix</h6>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <div style=" background:linear-gradient(white, gray); padding: 50px; height: 500px;" class="container  mt-5">
+        <div class="row ">
+            <div class="col-md-6">
+                <h1 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;" class="ms-5">
+                    Create</h1>
+                <div class="card mt-5 ms-5" style="width: 18rem; height: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <i class="bi bi-star-fill me-2" style="color:#000000;"></i>
+                         solutions
+                        </h5>
+
+                        <p style="font-size: x-small;" class="card-text mt-5">s the best college
+                            basketball shooter ever. She
+                            is also an inspiration to young
+                            girls everywhere who have hoop
+                            dreams. While Caitlin represents
+                            stardom, she also reveals the hard
+                            work and selfless play..</p>
+                        <div class="mt-5" style="display:flex;">
+                            <img style="width: 20%;height: 20%; border-radius: 90%;" src="/img/8.jfif" alt="">
+                            <p class="mt-2 ms-3">Dasia Taylor</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="card mb-3 border-0 bg-transparent" style="height: 60%;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzgFMkPFEMZneR0HIgnUjQ29A7wMND3_jdgw&s" class="card-img-top" style="height: 90%; object-fit: cover;" alt="...">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6>A simple</h6>
+                                <p>
+                                    She gets her four minutes of play at the end of the third quarter,
+                                    when she earns The simple 
+                                </p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6>successes</h6>
+                                <p>
+                                    championship game, Linnie is on the couch getting texts from herThe simple solutions
+                                   
+
+                                </p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6>creation</h6>
+                                <p>
+                                    The simple solutions are often
+
+                                    Teams are built from bottom to top, not the other.
+                                    
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div style=" background:linear-gradient(white, rgb(230, 171, 171));  padding: 50px; height: 500px;" class="container  mt-5">
+        <div class="row ">
+            <div class="col-md-6">
+                <h1 class="ms-5" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;">
+                    Deploy</h1>
+                <div class="card mt-5 ms-5" style="width: 18rem; height: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <i class="bi bi-bing" style="color:#000000;"></i>
+                            Bitbucket
+                        </h5>
+
+                        <p style="font-size: x-small;" class="card-text mt-5">
+                            For Dasia Taylor, the best
+                            solutions are the ones that help
+                            the most people. Her focus now
+                            is getting the color-changing
+                            sutures to developing countries
+                            Often, we think of high
+                            
+                            there are a lot of kids out there
+                            like Dasia. It might be time to let
+                            them give it a try....</p>
+                        <div class="mt-5" style="display:flex;">
+                            <img style="width: 20%;height: 20%; border-radius: 90%;" src="/img/9.jfif" alt="">
+                            <p class="mt-2 ms-3">Jennifer</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="card mb-3 border-0 bg-transparent" style="height: 60%;">
+                    <img src="/img/6.jfif" class="card-img-top" style="height: 90%; object-fit: cover;" alt="...">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6>Record</h6>
+                                <p>
+                                    Skin cancer is one of the most
+                                    common forms of cancer.In the journey 
+                                </p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6>simplest</h6>
+                                <p>
+                                    “There’s still a lot to do,” Heman says. He has plans to start a
+                                    nonprofit 
+
+                                </p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6> complex </h6>
+                                <p>
+                                    Teams are built from bottom to top, not the other way around.
+                                    There will always be
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div  style=" background:linear-gradient(white, rgb(235, 238, 167));  padding: 50px; height: 500px;" class="container mt-5 ">
+        <div class="row ">
+            <div class="col-md-6">
+                <h1 class="ms-5" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;">
+                    Manage</h1>
+                <div class="card mt-5 ms-5" style="width: 18rem; height: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <i class="bi bi-dropbox" style="color:#000000;"></i>
+                            Dropbox
+                        </h5>
+
+                        <p style="font-size: x-small;" class="card-text mt-5">s the best college
+                            basketball shooter ever. She
+                            is also an inspiration to young
+                            girls everywhere who have hoop
+                            dreams. While Caitlin represents
+                            stardom, she also reveals the hard
+                            work and selfless play..</p>
+                        <div class="mt-5" style="display:flex;">
+                            <img style="width: 20%;height: 20%; border-radius: 90%;" src="/5 (1).webp" alt="">
+                            <p class="mt-2 ms-3">Caitlin Clark</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+
+                <img src="/img/5.jfif" class="card-img-top" style="height: 100%; object-fit: cover;" alt="...">
+                <div class="card-body">
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+    <div class="container mt-5">
+        <h1 class="ms-5"> Deploy and scale seamlessly</h1>
+        <p class="ms-5">At some point in our lives, we will
+            all be in a situation for the first
+            time. <br>It’s scary. But if you face your
+            fears, the whole world opens up to
+            The<br> years had been turbulent.
+            Like all of usbusiness after an economic crash.
+            ’<br>Farnsworth
+
+        </p>
+
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card-r mt-5 ms-5" style="width: 18rem;background-color: rgb(232, 221, 209)" ;>
+                    <div class="card-body">
+                        <i class="bi bi-house-door" style="color:#9a5252; font-size: xx-large;"></i>
+                        <h5 class="card-title mt-3">
+
+                            A Tradition
+                        </h5>
+
+                        <p class="card-text">
+                            He fixed the motor and
+                            converted his mother’s handpowered washing machine into
+                            an electric-powered one. At 14, he
+                            showed his high school teacher awi thout barriers makes you realize  
+                            ..</p>
+
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-r mt-5 ms-5" style="width: 18rem;background-color: bisque" ;>
+                    <div class="card-body">
+                        <i class="bi bi-list-columns-reverse" style="color:#59a3b2; font-size: xx-large;"></i>
+                        <h5 class="card-title mt-3">
+
+                            A Tradition
+                        </h5>
+
+                        <p class="card-text">
+                            Watching the kids play together
+                            without barriers makes you realize
+                            that we are all the same, and
+                            having fun is for everybody. But it
+
+                            staff also has special needs. Seeing
+                            ..</p>
+
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-r mt-5 ms-5" style="width: 18rem;background-color: rgb(229, 235, 166)" ;>
+                    <div class="card-body">
+                        <i class="bi bi-prescription" style="color:#d782d3; font-size: xx-large;"></i>
+                        <h5 class="card-title mt-3">
+
+                            Morgan
+                        </h5>
+
+                        <p class="card-text">
+                            Everybody enjoys the rides,
+                            from the carousel to the train.
+                            Each ride is specially designed to
+                            accommodate wheelchairs. Even
+                            the water park provides waterproof
+                            wheelchairs
+                            ..</p>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-fluid mt-5 " style="background-color: #000000; padding: 5%;">
+        <div class="row">
+            <div class="col-md-6">
+                <h1 style="color: aliceblue;"> Set Up Your Site,<br> Pick a plan later</h1>
+                <p style="color: rgb(207, 147, 36);">
+                    Pereira took the penguin home,
+                    gently cleaned it and spent the
+                    <br> next week nursing it back to health.
+                    He named it Dindim, <br>a Portuguese
+                    word meaning
+                </p>
+                <button type="button" class="btn btn-light">See More</button>
+            </div>
+            <div class="col-md-6">
+                <p style="color: rgb(207, 147, 36);">Dindim is a Magellanic penguin,
+                    a species known for living</p>
+
+                <div class="row " style="color: rgb(135, 138, 140);">
+                    <div class="col-md-3 mt-5"> SAMSUNG</div>
+                    <div class="col-md-3  mt-5"> CANON</div>
+                    <div class="col-md-3  mt-5"> Nikon</div>
+                    <div class="col-md-3  mt-5">hio sodwer</div>
+                    <div class="col-md-3  mt-5"> SONY</div>
+                    <div class="col-md-3  mt-5"> <i class="bi bi-bing" style="color:#cfcccc;"></i>
+                        Bitbucket</div>
+                    <div class="col-md-3  mt-5"> Uber</div>
+                    <div class="col-md-3  mt-5"><i class="bi bi-alipay" style="color:#cfcccc;"></i>
+                        tinder</div>
+                    <div class="col-md-3  mt-5"><i class="bi bi-award-fill" style="color:#cfcccc;"></i>
+                        unle</div>
+                    <div class="col-md-3  mt-5"> Netflix</div>
+                    <div class="col-md-3  mt-5"> casio</div>
+                    <div class="col-md-3  mt-5"><i class="bi bi-claude" style="color:#cfcccc;"></i>
+                        unle</div>
+
+
+
+
+
+
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="bg-white text-dark pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <!-- About -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">My Website</h5>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">Short</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">Someone</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">Someone</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">the library</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">offered </p>
+                </div>
+
+
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">Champion.</h5>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">“It was simply</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">the endless</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">besides watching</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">Standing</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">forest the size</p>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-md-3 mb-4">
+
+                    <h5 class="fw-bold"> needed help. </h5>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">running</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);"> assistance</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">besides watching</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">beating</p>
+                    <p style="font-family: cursive;  color: rgb(207, 147, 36);">remembers</p>
+                </div>
+
+                <!-- Social -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">Follow Us</h5>
+                    <div> <i class="bi bi-facebook" style="font-size:28px; color:#1877F2;"></i>
+                    </div>
+                    <div> <i class="bi bi-twitter" style=" font-size:28px; color: #53a1ff;"></i></div>
+
+                    <div><i class="bi bi-instagram" style="color: #fff; font-size:28px;
+  background: linear-gradient(45deg, #ff6a00, #ee0979); "></i>
+                        </i>
+                    </div>
+                    <div><i class="bi bi-youtube" style="font-size: 28px; color: rgb(244, 18, 18);"></i></div>
+
+                </div>
+
+
+            </div>
+        </div>
+        <hr class="bg-dark">
+        <div class="text-center">
+            © 2025 MyWebsite.com
+        </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+    <script src=" https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+        </script>
+
+
+</body>
+
+</html>
